@@ -2,6 +2,17 @@
 @source "../src";
 @import "tw-animate-css";
 
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap");
+
+@theme {
+  --color-kraft-base: #f4f1ea;
+  --color-kraft-accent: #d9d2c5;
+  --color-petal-soft: #fdf2f2;
+  --color-botanical-deep: #2d302a;
+  --font-serif: "Instrument Serif", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 /*
